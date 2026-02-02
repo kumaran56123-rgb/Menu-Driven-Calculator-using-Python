@@ -1,0 +1,94 @@
+1. Project Title
+
+Menu-Driven Calculator Using Python
+
+2. Problem Statement
+
+To design and implement a menu-driven calculator that performs basic arithmetic operations such as addition, subtraction, multiplication, and division using Python.
+
+3. Objectives
+
+To build a simple calculator using Python
+
+To practice menu-driven programming
+
+To understand loops, conditional statements, and user input
+
+To simulate real-life calculator operations
+
+4. Tools Used
+
+Python 3
+
+VS Code / Any Python IDE
+
+5. Project Description
+
+This project simulates a calculator application where the user selects an operation from a menu. Based on the selected option, the program performs the corresponding arithmetic operation on two user-provided numbers. The menu is displayed repeatedly until the user chooses to exit.
+
+6. Algorithm
+
+Display the calculator menu
+
+Accept the user’s choice
+
+If the choice is valid, read two numbers
+
+Perform the selected operation
+
+Display the result
+
+Repeat the menu until the exit option is selected
+
+7. Program (Python Code)
+while True:
+    print("----- Menu-Driven Calculator -----")
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+    print("5. Exit")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice in [1, 2, 3, 4]:
+        num1 = float(input("Enter first number: "))
+        num2 = float(input("Enter second number: "))
+
+        if choice == 1:
+            print("Result =", num1 + num2)
+        elif choice == 2:
+            print("Result =", num1 - num2)
+        elif choice == 3:
+            print("Result =", num1 * num2)
+        elif choice == 4:
+            if num2 != 0:
+                print("Result =", num1 / num2)
+            else:
+                print("Error: Division by zero is not allowed")
+
+    elif choice == 5:
+        print("Thank you for using the calculator")
+        break
+    else:
+        print("Invalid choice")
+
+8. Sample Output
+----- Menu-Driven Calculator -----
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Exit
+Enter your choice: 1
+Enter first number: 10
+Enter second number: 5
+Result = 15.0
+
+9. Result
+
+The menu-driven calculator successfully performs addition, subtraction, multiplication, and division operations based on user input. It also handles invalid choices and division by zero effectively.
+
+10. Conclusion
+
+This project demonstrates the use of Python to build a simple menu-driven calculator using loops and conditional statements. It helps in understanding basic programming concepts and improves logical thinking and problem-solving skills.
